@@ -1,0 +1,231 @@
+import React from 'react'; 
+import ReactDOM from 'react-dom'; 
+import { Area } from '@evershop/evershop/components/common';
+import { renderHtml } from '@evershop/evershop/components/common';
+import e6eabf575dcebde6caab7dd523421ae61 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/auth/pages/admin/all/AdminUser.js';
+import e52b44789eeb87bdb2ea0da8c5ceb6aa8 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/all/CatalogMenuGroup.js';
+import eb0f79bdcfe57f5b7a048e997be461bd5 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/all/NewProductQuickLink.js';
+import e2ca339f45efed11a6e89d68436c22035 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/categoryEdit+categoryNew/FormContent.js';
+import e7b80c455b2236eba92575444b41f5e6b from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/categoryEdit+categoryNew/General.js';
+import e36d171bc367719e056a5a65cdff6ab24 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/categoryEdit+categoryNew/Image.js';
+import e3a5974949d24877a5ca6e139e5c00f19 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/categoryEdit+categoryNew/PageHeading.js';
+import e8442bb8e9b37bc1b4e0a1c2656f3192c from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/categoryEdit+categoryNew/Seo.js';
+import e4c4e555497a250e2b32cfcb9e7b43eeb from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/categoryEdit+categoryNew/Status.js';
+import e841ccef87793b8c62f35bddc143cfe7f from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/catalog/pages/admin/categoryNew/CategoryNewForm.js';
+import e10ecd1235ddd7b02bbafb2e1dd15845c from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/checkout/pages/admin/all/ShippingSettingMenu.js';
+import e50c360be9521e0c5ce1e0ddd437d703d from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/CmsMenuGroup.js';
+import e5dbbb997921daa8aae5408d082182c07 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/CopyRight.js';
+import e3e905621f51174fb6557fba1fc6d3c7f from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/Layout.js';
+import e45dd0e8a07998177b897f0dfad99e4b8 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/Logo.js';
+import e54ec6670c1cc9267efc1a551e8293676 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/Meta.js';
+import ed269c8674679da20fecceaf7ad0a9522 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/Navigation.js';
+import e18bb79c45de285add2e4f70020655fb8 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/Notification.js';
+import e22b80dffffae2759b89be6a7bbc34b96 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/QuickLinks.js';
+import ea78256d61b8b481bf24d568272c7aa5f from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/SearchBox.js';
+import ec8afae13b373080f7750ff45a6b2589e from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/cms/pages/admin/all/Version.js';
+import e228ebf5238d94181511ea0051c9828d0 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/customer/pages/admin/all/CustomerMenuGroup.js';
+import ebc1ae9e68d87fcbb9aa0b5965a20878d from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/oms/pages/admin/all/OmsMenuGroup.js';
+import eeca6e857bfa6029251bf5acd5ea4413c from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/promotion/pages/admin/all/CouponMenuGroup.js';
+import e27dc57b4a9dc3dfcbe06336e4bf07c1d from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/promotion/pages/admin/all/NewCouponQuickLink.js';
+import eb1755f4943906126ffb562fde177d763 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/setting/pages/admin/all/PaymentSettingMenu.js';
+import e263494fdff136fa1b953d37e452f86ec from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/setting/pages/admin/all/SettingMenuGroup.js';
+import e72177d874c38d26e44cb15352861e718 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/setting/pages/admin/all/StoreSettingMenu.js';
+import e7c5f489018b7a2769449f8f6cc2f7128 from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/modules/tax/pages/admin/all/TaxSettingMenu.js';
+import e64d5f55e1458c5d164144208cc0ae5a0 from 'file:///E:/grocery_shop_admin/grocery-admin/extensions/sample/dist/pages/admin/all/Hello.js';
+import collection_products from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/components/admin/widgets/CollectionProductsSetting.js';
+import text_block from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/components/admin/widgets/TextBlockSetting.js';
+import basic_menu from 'file:///E:/grocery_shop_admin/grocery-admin/node_modules/@evershop/evershop/dist/components/admin/widgets/BasicMenuSetting.js';
+export default renderHtml;
+Area.defaultProps.components = {
+  header: {
+    e6eabf575dcebde6caab7dd523421ae61: {
+      id: 'e6eabf575dcebde6caab7dd523421ae61',
+      sortOrder: 50,
+      component: { default: e6eabf575dcebde6caab7dd523421ae61 }
+    },
+    e45dd0e8a07998177b897f0dfad99e4b8: {
+      id: 'e45dd0e8a07998177b897f0dfad99e4b8',
+      sortOrder: 10,
+      component: { default: e45dd0e8a07998177b897f0dfad99e4b8 }
+    },
+    ea78256d61b8b481bf24d568272c7aa5f: {
+      id: 'ea78256d61b8b481bf24d568272c7aa5f',
+      sortOrder: 20,
+      component: { default: ea78256d61b8b481bf24d568272c7aa5f }
+    }
+  },
+  adminMenu: {
+    e52b44789eeb87bdb2ea0da8c5ceb6aa8: {
+      id: 'e52b44789eeb87bdb2ea0da8c5ceb6aa8',
+      sortOrder: 20,
+      component: { default: e52b44789eeb87bdb2ea0da8c5ceb6aa8 }
+    },
+    e50c360be9521e0c5ce1e0ddd437d703d: {
+      id: 'e50c360be9521e0c5ce1e0ddd437d703d',
+      sortOrder: 60,
+      component: { default: e50c360be9521e0c5ce1e0ddd437d703d }
+    },
+    e22b80dffffae2759b89be6a7bbc34b96: {
+      id: 'e22b80dffffae2759b89be6a7bbc34b96',
+      sortOrder: 10,
+      component: { default: e22b80dffffae2759b89be6a7bbc34b96 }
+    },
+    e228ebf5238d94181511ea0051c9828d0: {
+      id: 'e228ebf5238d94181511ea0051c9828d0',
+      sortOrder: 40,
+      component: { default: e228ebf5238d94181511ea0051c9828d0 }
+    },
+    ebc1ae9e68d87fcbb9aa0b5965a20878d: {
+      id: 'ebc1ae9e68d87fcbb9aa0b5965a20878d',
+      sortOrder: 30,
+      component: { default: ebc1ae9e68d87fcbb9aa0b5965a20878d }
+    },
+    eeca6e857bfa6029251bf5acd5ea4413c: {
+      id: 'eeca6e857bfa6029251bf5acd5ea4413c',
+      sortOrder: 50,
+      component: { default: eeca6e857bfa6029251bf5acd5ea4413c }
+    },
+    e263494fdff136fa1b953d37e452f86ec: {
+      id: 'e263494fdff136fa1b953d37e452f86ec',
+      sortOrder: 500,
+      component: { default: e263494fdff136fa1b953d37e452f86ec }
+    }
+  },
+  quickLinks: {
+    eb0f79bdcfe57f5b7a048e997be461bd5: {
+      id: 'eb0f79bdcfe57f5b7a048e997be461bd5',
+      sortOrder: 20,
+      component: { default: eb0f79bdcfe57f5b7a048e997be461bd5 }
+    },
+    e27dc57b4a9dc3dfcbe06336e4bf07c1d: {
+      id: 'e27dc57b4a9dc3dfcbe06336e4bf07c1d',
+      sortOrder: 30,
+      component: { default: e27dc57b4a9dc3dfcbe06336e4bf07c1d }
+    }
+  },
+  categoryForm: {
+    e2ca339f45efed11a6e89d68436c22035: {
+      id: 'e2ca339f45efed11a6e89d68436c22035',
+      sortOrder: 10,
+      component: { default: e2ca339f45efed11a6e89d68436c22035 }
+    }
+  },
+  leftSide: {
+    e7b80c455b2236eba92575444b41f5e6b: {
+      id: 'e7b80c455b2236eba92575444b41f5e6b',
+      sortOrder: 10,
+      component: { default: e7b80c455b2236eba92575444b41f5e6b }
+    },
+    e8442bb8e9b37bc1b4e0a1c2656f3192c: {
+      id: 'e8442bb8e9b37bc1b4e0a1c2656f3192c',
+      sortOrder: 60,
+      component: { default: e8442bb8e9b37bc1b4e0a1c2656f3192c }
+    }
+  },
+  rightSide: {
+    e36d171bc367719e056a5a65cdff6ab24: {
+      id: 'e36d171bc367719e056a5a65cdff6ab24',
+      sortOrder: 10,
+      component: { default: e36d171bc367719e056a5a65cdff6ab24 }
+    },
+    e4c4e555497a250e2b32cfcb9e7b43eeb: {
+      id: 'e4c4e555497a250e2b32cfcb9e7b43eeb',
+      sortOrder: 15,
+      component: { default: e4c4e555497a250e2b32cfcb9e7b43eeb }
+    }
+  },
+  content: {
+    e3a5974949d24877a5ca6e139e5c00f19: {
+      id: 'e3a5974949d24877a5ca6e139e5c00f19',
+      sortOrder: 5,
+      component: { default: e3a5974949d24877a5ca6e139e5c00f19 }
+    },
+    e841ccef87793b8c62f35bddc143cfe7f: {
+      id: 'e841ccef87793b8c62f35bddc143cfe7f',
+      sortOrder: 10,
+      component: { default: e841ccef87793b8c62f35bddc143cfe7f }
+    },
+    e64d5f55e1458c5d164144208cc0ae5a0: {
+      id: 'e64d5f55e1458c5d164144208cc0ae5a0',
+      sortOrder: 0,
+      component: { default: e64d5f55e1458c5d164144208cc0ae5a0 }
+    }
+  },
+  settingPageMenu: {
+    e10ecd1235ddd7b02bbafb2e1dd15845c: {
+      id: 'e10ecd1235ddd7b02bbafb2e1dd15845c',
+      sortOrder: 15,
+      component: { default: e10ecd1235ddd7b02bbafb2e1dd15845c }
+    },
+    eb1755f4943906126ffb562fde177d763: {
+      id: 'eb1755f4943906126ffb562fde177d763',
+      sortOrder: 10,
+      component: { default: eb1755f4943906126ffb562fde177d763 }
+    },
+    e72177d874c38d26e44cb15352861e718: {
+      id: 'e72177d874c38d26e44cb15352861e718',
+      sortOrder: 5,
+      component: { default: e72177d874c38d26e44cb15352861e718 }
+    },
+    e7c5f489018b7a2769449f8f6cc2f7128: {
+      id: 'e7c5f489018b7a2769449f8f6cc2f7128',
+      sortOrder: 20,
+      component: { default: e7c5f489018b7a2769449f8f6cc2f7128 }
+    }
+  },
+  footerLeft: {
+    e5dbbb997921daa8aae5408d082182c07: {
+      id: 'e5dbbb997921daa8aae5408d082182c07',
+      sortOrder: 10,
+      component: { default: e5dbbb997921daa8aae5408d082182c07 }
+    },
+    ec8afae13b373080f7750ff45a6b2589e: {
+      id: 'ec8afae13b373080f7750ff45a6b2589e',
+      sortOrder: 20,
+      component: { default: ec8afae13b373080f7750ff45a6b2589e }
+    }
+  },
+  body: {
+    e3e905621f51174fb6557fba1fc6d3c7f: {
+      id: 'e3e905621f51174fb6557fba1fc6d3c7f',
+      sortOrder: 10,
+      component: { default: e3e905621f51174fb6557fba1fc6d3c7f }
+    },
+    e18bb79c45de285add2e4f70020655fb8: {
+      id: 'e18bb79c45de285add2e4f70020655fb8',
+      sortOrder: 10,
+      component: { default: e18bb79c45de285add2e4f70020655fb8 }
+    }
+  },
+  head: {
+    e54ec6670c1cc9267efc1a551e8293676: {
+      id: 'e54ec6670c1cc9267efc1a551e8293676',
+      sortOrder: 5,
+      component: { default: e54ec6670c1cc9267efc1a551e8293676 }
+    }
+  },
+  adminNavigation: {
+    ed269c8674679da20fecceaf7ad0a9522: {
+      id: 'ed269c8674679da20fecceaf7ad0a9522',
+      sortOrder: 10,
+      component: { default: ed269c8674679da20fecceaf7ad0a9522 }
+    }
+  },
+  '*': {
+    collection_products: {
+      id: 'collection_products',
+      sortOrder: 0,
+      component: { default: collection_products }
+    },
+    text_block: {
+      id: 'text_block',
+      sortOrder: 0,
+      component: { default: text_block }
+    },
+    basic_menu: {
+      id: 'basic_menu',
+      sortOrder: 0,
+      component: { default: basic_menu }
+    }
+  }
+} 

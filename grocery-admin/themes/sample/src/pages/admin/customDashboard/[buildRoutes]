@@ -1,0 +1,12 @@
+import { buildUrl } from '@evershop/evershop/src/lib/router/buildUrl';
+
+export default () => {
+  return [
+    {
+      id: 'customAdminDashboard',
+      path: '/admin/custom-dashboard',
+      component: resolve(__dirname, 'index.tsx'),
+      isAdmin: true
+    }
+  ];
+};

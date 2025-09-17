@@ -1,0 +1,252 @@
+// File: themes/src/components/admin/AdminDashboard.scss
+
+.custom-admin-dashboard {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.admin-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+  .admin-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    .admin-user-info {
+      span {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 0.5rem 1rem;
+        border-radius: 25px;
+        font-size: 0.9rem;
+      }
+    }
+  }
+}
+
+.admin-layout {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: calc(100vh - 80px);
+}
+
+.admin-sidebar {
+  width: 250px;
+  background: white;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem 0;
+
+  .admin-nav {
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin: 0;
+
+        a {
+          display: block;
+          padding: 1rem 2rem;
+          color: #64748b;
+          text-decoration: none;
+          font-weight: 500;
+          transition: all 0.3s ease;
+          border-left: 3px solid transparent;
+
+          &:hover {
+            background: #f8fafc;
+            color: #4f46e5;
+            border-left-color: #4f46e5;
+            transform: translateX(5px);
+          }
+        }
+      }
+    }
+  }
+}
+
+.admin-main-content {
+  flex: 1;
+  padding: 2rem;
+
+  .admin-content-header {
+    margin-bottom: 2rem;
+
+    h2 {
+      color: #1e293b;
+      font-size: 2rem;
+      margin: 0;
+      font-weight: 700;
+    }
+  }
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+
+  .stat-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    h3 {
+      color: #64748b;
+      font-size: 0.9rem;
+      margin: 0 0 0.5rem 0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+
+    .stat-number {
+      color: #1e293b;
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin: 0;
+    }
+  }
+}
+
+.admin-recent-section {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+
+  h3 {
+    color: #1e293b;
+    font-size: 1.3rem;
+    margin: 0;
+    padding: 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+    font-weight: 700;
+  }
+}
+
+.admin-table-container {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+
+  thead {
+    background: #f8fafc;
+
+    th {
+      text-align: left;
+      padding: 1rem 1.5rem;
+      color: #64748b;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  tbody {
+    tr {
+      border-bottom: 1px solid #e2e8f0;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background: #f8fafc;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    td {
+      padding: 1rem 1.5rem;
+      color: #334155;
+    }
+  }
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+
+  &.status-pending {
+    background: #fef3c7;
+    color: #d97706;
+  }
+
+  &.status-completed {
+    background: #d1fae5;
+    color: #059669;
+  }
+
+  &.status-cancelled {
+    background: #fee2e2;
+    color: #dc2626;
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    
+    .admin-nav ul {
+      display: flex;
+      overflow-x: auto;
+      
+      li {
+        white-space: nowrap;
+      }
+    }
+  }
+
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header .admin-header-content {
+    padding: 0 1rem;
+    
+    h1 {
+      font-size: 1.4rem;
+    }
+  }
+
+  .admin-main-content {
+    padding: 1rem;
+  }
+}
