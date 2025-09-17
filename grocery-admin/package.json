@@ -13,10 +13,11 @@
     "dev": "evershop dev"
   },
   "dependencies": {
-    "@evershop/evershop": "^2.0.1"
+    "@evershop/evershop": "^2.0.1",
+    "react": "^17.0.2"
   },
   "workspaces": [
-    "themes/*"
+    "extensions/*"
   ],
   "devDependencies": {
     "@parcel/watcher": "^2.5.1",
